@@ -16,7 +16,7 @@ For years, new control types and UI designs for operating system and web have pr
 * Public functions should be prefixed with the `MUI` (ModernUI) abbreviation
 * Private functions should be prefixed with `_MUI_`
  
-As a guideline, code longer than 10-15 lines (approx) can be placed in their own procedure. Typically this might be for processing `WM_` messages (`WM_PAINT`) or where it helps readability.
+As a guideline, long code can be placed in their own procedure. Typically this might be for processing `WM_` messages (`WM_PAINT`) or where it helps readability.
 
 ### Variables
 Variables should be prefixed with Hungarian notation where possible
@@ -32,7 +32,7 @@ Variables should be prefixed with Hungarian notation where possible
 The inclusion of the ModernUI.inc and ModernUI.lib is required plus at a minimum one other control library and its own include file.
 
 ### Control Library Properties & Themes
-The functions: `MUIGetProperty`, `MUISetProperty`, `MUIGetPropertyEx`, `MUISetPropertyEx`, `MUISetTheme`, `MUIGetTheme` and the equivalent custom messages can be used to get and set property values for a ModernUI Control. Typically these relate to colours and fonts and other various attributes of the control.
+The functions: `MUIGetExtProperty`, `MUISetExtProperty`, `_MUIGetIntProperty`, `_MUISetIntProperty` and the equivalent custom messages can be used to get and set property values for a ModernUI Control. Typically these relate to colours and fonts and other various attributes of the control.
 
 ### Control Properties
 
@@ -42,6 +42,9 @@ Memory for both should be allocated during control creation (`WM_CREATE` or `WM_
  
 The pointer to the block of memory for storing internal properties is stored at `cbWndExtra +0` and the pointer to the block of memory for storing external properties is stored at `cbWndExtra +4`
  
-Properties are defined as constant values which can be passed to the `MUIGetProperty` / `MUISetProperty` functions.
+Internal properties (to be changed by control developer) are defined as constant values which can be passed to the `_MUIGetIntProperty` / `_MUISetIntProperty` functions.
+
+External properties (allowed to be changed by end-user) are defined as constant values which can be passed to the `MUIGetExtProperty` / `MUISetExtProperty` functions.
+
  
 Each control should define there list of properties in their own include file for the user to reference.

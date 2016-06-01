@@ -13,6 +13,14 @@ The CaptionBar can be added to your projects in two ways:
 ### CaptionBar Styles
 The CaptionBar control supports a number of style flags (defined in the .inc include file) that allow you to customize the behaviour of the control, what system buttons to include, alignment of caption text etc.
 
+```
+MUICS_LEFT                  EQU 0h   ; left align caption bar text
+MUICS_CENTER                EQU 1h   ; center align caption bar text
+MUICS_NOMINBUTTON           EQU 2h   ; no minimize button
+MUICS_NOMAXBUTTON           EQU 4h   ; no maximize/restore button
+MUICS_NOCLOSEBUTTON         EQU 8h   ; no close button
+MUICS_REDCLOSEBUTTON        EQU 10h  ; close button uses win8+ red background color
+```
 
 ### CaptionBar Properties
 The CaptionBar control supports a number of Properties for changing attributes such as text and background colours, and colours to use when the mouse moves over the system buttons.

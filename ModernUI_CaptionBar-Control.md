@@ -25,3 +25,20 @@ MUICS_REDCLOSEBUTTON        EQU 10h  ; close button uses win8+ red background co
 ### CaptionBar Properties
 The CaptionBar control supports a number of Properties for changing attributes such as text and background colours, and colours to use when the mouse moves over the system buttons.
 
+```
+@CaptionBarTextColor        EQU 0   ; Text color for caption text and system buttons (min/max/restore/close)
+@CaptionBarTextFont	    EQU 4   ; Font for caption text
+@CaptionBarBackColor        EQU 8   ; Background color of caption and system buttons
+@CaptionBarBtnTxtRollColor  EQU 12  ; Text color for system buttons when mouse moves over them
+@CaptionBarBtnBckRollColor  EQU 16  ; Background color for system buttons when mouse moves over them
+```
+
+Properties can be read or changed by using the `MUICaptionBarGetProperty` and `MUICaptionBarSetProperty` functions
+
+For example to change the background color of the caption and system buttons:
+
+```
+Invoke MUICaptionBarCreate, hWin, Addr AppName, 32d, IDC_CAPTIONBAR, MUICS_LEFT or MUICS_REDCLOSEBUTTON
+mov hCaptionBar, eax
+Invoke MUICaptionSetProperty, hCaptionBar, @CaptionBarBackColor, MUI_RGBCOLOR(128,128,128) ; changes it to a greyish color
+```

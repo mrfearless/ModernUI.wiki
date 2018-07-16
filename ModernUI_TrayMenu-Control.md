@@ -140,3 +140,55 @@ Used with the `dwStyle` of  the `MUITrayIconShowNotification' function
 - `@TrayMenuType` - Tray Menu Type: `MUITMT_MENUDEFER`, `MUITMT_POPUPMENU`, `MUITMT_MENUITEMS`, or `MUITMT_NOMENUEVER`
 - `@TrayMenuHandleMenu` - hMenu
 - `@TrayMenuExtraWndHandle` - hWnd extra window handle to use for restoring a main window that isnt parent to current child window that TrayMenu is based on.
+
+## TrayMenu Macros
+
+The macros are an optional way of constructing a menu. At runtime the menu is created by looping through the data structure and creating the menu items based on the supplied data of the `MUITMITEM` structure. The start and end of the structure, as defined by the label used to represent this, are marked with special characters to recognize the start and end of this data block. The `MenuType` parameter of the `TrayMenuCreate` and `TrayMenuAssignMenu` functions has to be set to `MUITMT_MENUITEMS` if using these macros.
+
+- `MUITRAYMENU` - Begins tray menu definition. Requires a parameter for the Tray Menu label.
+- `MUITRAYMENU_ITEM` - Adds a row of data representing a `MUITMITEM` structure. Parameters required for Menu Text, Menu Resource ID, Menu State. Menu State can be ENABLED or DISABLED. Menu Text set to begin with a dash '-' is seen as a menu separator, other parameters for menu separator are not required.
+- `MUITRAYMENU_END` - Ends the tray menu definition.
+
+
+Example:
+
+```
+.CONST
+IDM_TEST0               EQU 10007
+IDM_TEST1               EQU 10008
+IDM_TRAY_URL            EQU 10009
+IDM_TRAY_EXIT           EQU 10010
+IDM_TRAY_OPT            EQU 10011
+
+.DATA
+szTrayMenuTooltip       DB 'ModernUI TrayMenu',0
+szTest0                 DB "TrayMenu Control",0
+szTest1                 DB "fearless 2016",0
+szWebUrl                DB "www.LetTheLight.in",0
+szOptions               DB "Options...",0
+szTrayMenuExit          DB "Exit",0
+
+; TrayMenu macros used to define a menu for use with the TrayMenu control
+;
+;                      Menu Text Var      Menu ID        Menu State Notes
+;                      __________________ ______________ __________ ______
+MUITRAYMENU TrayMenu1
+    MUITRAYMENU_ITEM   szTest0,           IDM_TEST0,     ENABLED    ; Test 0
+    MUITRAYMENU_ITEM   -----------------                            ; Seperator
+    MUITRAYMENU_ITEM   szTest1,           IDM_TEST1,     ENABLED    ; Test 1
+    MUITRAYMENU_ITEM   szWebUrl,          IDM_TRAY_URL,  ENABLED    ; Url
+    MUITRAYMENU_ITEM   -----------------                            ; Seperator
+    MUITRAYMENU_ITEM   szOptions,         IDM_TRAY_OPT,  ENABLED    ; Options
+    MUITRAYMENU_ITEM   -----------------                            ; Seperator
+    MUITRAYMENU_ITEM   szTrayMenuExit,    IDM_TRAY_EXIT, ENABLED    ; Exit 
+MUITRAYMENU_END
+
+.DATA?
+hIcoMain                DD ?
+hTrayMenu               DD ?
+
+.CODE
+; Create our ModernUI_TrayMenu control
+Invoke MUITrayMenuCreate, hWin, hIcoMain, Addr szTrayMenuTooltip, MUITMT_MENUITEMS, Addr TrayMenu1, MUITMS_MINONCLOSE or MUITMS_HIDEIFMIN, NULL
+mov hTrayMenu, eax
+```

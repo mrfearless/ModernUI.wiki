@@ -100,7 +100,7 @@
 ### MUISetRegionFromResource
 *Description*: Loads a region from a resource (similar to the `MUILoadRegionFromResource` function) and sets the region to the window specified by the `hWin` parameter. Additionally creates a copy of the region and returns this to the variable pointed to by the `lpdwCopyRgn` parameter - for use with drawing frame borders for example.
 
-*Parameters*: `hWin`, `idRgnRes`, ``lpdwCopyRgn`, `bRedraw`
+*Parameters*: `hWin`, `idRgnRes`, `lpdwCopyRgn`, `bRedraw`
 
 ## ModernUI Macros
 

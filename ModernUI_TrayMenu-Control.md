@@ -122,7 +122,7 @@ Used with the `dwStyle` parameter  of the `TrayMenuCreate` function
 - `MUITMS_DEFAULT` - Default style
 - `MUITMS_MINONCLOSE` - Minimizes parent window when close clicked
 - `MUITMS_HIDEIFMIN` - Hide parent window when minimized
-- `MUITMS_HWNDEXTRA` - Use `@TrayMenuExtraWndHandle` property for the handle to use as the window to process for hiding/showing, instead of the default parent window to the TrayMenu control..
+- `MUITMS_HWNDEXTRA` - Use the `hWndExtra` parameter of the `TrayMenuCreate` function or the `@TrayMenuExtraWndHandle` property for the handle to use as the window to process for hiding/showing, instead of the default parent window to the TrayMenu control..
 
 **Tray Menu Notification Icon:**
 Used with the `dwStyle` of  the `MUITrayIconShowNotification' function

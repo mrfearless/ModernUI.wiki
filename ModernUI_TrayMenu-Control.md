@@ -1,5 +1,3 @@
-# ModernUI_TrayMenu Control
-
 ## TrayMenu Functions
 
 ### MUITrayMenuRegister 

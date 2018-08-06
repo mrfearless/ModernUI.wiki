@@ -1,2 +1,0 @@
-##  ModernUI_ProgressDots Control
-

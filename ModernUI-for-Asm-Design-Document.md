@@ -1,6 +1,3 @@
-ModernUI for Asm Design Document
-================================
-
 
 ## Project Goals
 
@@ -15,7 +12,7 @@ For years, new control types and UI designs for operating system and web have pr
 
 * Public functions should be prefixed with the `MUI` (ModernUI) abbreviation
 * Private functions should be prefixed with `_MUI_`
- 
+
 As a guideline, long code can be placed in their own procedure. Typically this might be for processing `WM_` messages (`WM_PAINT`) or where it helps readability.
 
 ### Variables
@@ -71,5 +68,5 @@ External properties (allowed to be changed by end-user) are defined as constant 
 Controls should respond to the `MUI_GETPROPERTY` / `MUI_SETPROPERTY` messages, handling them with a forwarding call to `MUIGetExtProperty` / `MUISetExtProperty` functions and taking care of any other details as required.
 
 Each control should also provide there own get / set property functions, which may just be wrappers for calls to the `MUI_GETPROPERTY` / `MUI_SETPROPERTY` messages. For controls that have other child controls that might be affected by a change to the parent's property value, this can be handled within `MUI_GETPROPERTY` / `MUI_SETPROPERTY` messages.
- 
+
 Each control should define there list of properties in their own include file for the user to reference.

@@ -1,5 +1,3 @@
-# ModernUI x86 Framework Library
-
 ## ModernUI Functions
 
 ### MUIGetExtProperty

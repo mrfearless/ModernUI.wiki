@@ -1,4 +1,3 @@
-## ModernUI_CaptionBar Control
 ![MUICaptionBar](http://s20.postimg.org/d2c17bv4t/MUICaption_Bar.png)
 
 The CaptionBar is a control that comprises a rectangle containing the caption text or title of the window / dialog, along with one or more system buttons. System buttons are typically minimize, maximize/restore and close.

@@ -1,5 +1,3 @@
-# Manually Building
-
 The ModernUI Library and ModernUI Controls come with a RadASM project to help build the sources. However if you wish to build them manually here are the command line options you should use.
 
 ## ModernUI Library

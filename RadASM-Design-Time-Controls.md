@@ -1,1 +1,0 @@
-# RadASM Design Time Controls

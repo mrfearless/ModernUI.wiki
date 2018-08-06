@@ -1,7 +1,6 @@
-#### [Home][Home]
-#### [ModernUI for Asm Design Document](ModernUI-for-Asm-Design-Document)
-#### [ModernUI Framework Library](ModernUI-Library)
-#### ModernUI Controls
+##### [ModernUI for Asm Design Document](ModernUI-for-Asm-Design-Document)
+##### [ModernUI Framework Library](ModernUI-Library)
+##### ModernUI Controls
 * [ModernUI_Button](ModernUI_Button-Control)
 * [ModernUI_CaptionBar](ModernUI_CaptionBar-Control)
 * [ModernUI_Checkbox](ModernUI_Checkbox-Control)

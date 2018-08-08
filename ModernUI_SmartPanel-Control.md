@@ -32,8 +32,7 @@
 
 **MUISmartPanelSetCurrentPanel**
 
-*Description*: Sets the active panel to show, as specified via the panel index parameter `PanelIndex`. If panels are set to slide (animate) with any of the styles `MUISPS_SLIDEPANELS_SLOW`, `MUISPS_SLIDEPANELS_NORMAL`, `MUISPS_SLIDEPANELS` , `MUISPS_SLIDEPANELS_FAST`,`MUISPS_SLIDEPANELS_VFAST` 
-they will slide from right or left depending on the old panel index vs the new panel index that will be set as the active panel. bNotify is an optional param that will send a `WM_NOTIFY` message to the parent of the ModernUI_SmartPanel control with a code of `MUISPN_SELCHANGED` and a `NM_MUISMARTPANEL` structure.
+*Description*: Sets the active panel to show, as specified via the panel index parameter `PanelIndex`. If panels are set to slide (animate) with any of the styles `MUISPS_SLIDEPANELS_SLOW`, `MUISPS_SLIDEPANELS_NORMAL`, `MUISPS_SLIDEPANELS` , `MUISPS_SLIDEPANELS_FAST`,`MUISPS_SLIDEPANELS_VFAST` they will slide from right or left depending on the old panel index vs the new panel index that will be set as the active panel. bNotify is an optional param that will send a `WM_NOTIFY` message to the parent of the ModernUI_SmartPanel control with a code of `MUISPN_SELCHANGED` and a `NM_MUISMARTPANEL` structure.
 
 *Parameters*: `hModernUI_SmartPanel`, `PanelIndex`, `bNotify`
 
@@ -45,15 +44,13 @@ they will slide from right or left depending on the old panel index vs the new p
 
 **MUISmartPanelNextPanel**
 
-*Description*: Sets the active current panel to the next panel. If style `MUISPS_SPS_WRAPAROUND` is specified at creation, the panel will move and wrap around from the last panel to the first panel if it is currently at the last panel, instead of doing nothing. If panels are set to slide (animate) with any of the styles `MUISPS_SLIDEPANELS_SLOW`, `MUISPS_SLIDEPANELS_NORMAL`, `MUISPS_SLIDEPANELS` , `MUISPS_SLIDEPANELS_FAST`,`MUISPS_SLIDEPANELS_VFAST` 
-they will slide from left to right. bNotify is an optional parameter that if `TRUE` will send a `WM_NOTIFY` message to the parent of the ModernUI_SmartPanel control with a code of `MUISPN_SELCHANGED` and a `NM_MUISMARTPANEL` structure.
+*Description*: Sets the active current panel to the next panel. If style `MUISPS_SPS_WRAPAROUND` is specified at creation, the panel will move and wrap around from the last panel to the first panel if it is currently at the last panel, instead of doing nothing. If panels are set to slide (animate) with any of the styles `MUISPS_SLIDEPANELS_SLOW`, `MUISPS_SLIDEPANELS_NORMAL`, `MUISPS_SLIDEPANELS` , `MUISPS_SLIDEPANELS_FAST`,`MUISPS_SLIDEPANELS_VFAST` they will slide from left to right. bNotify is an optional parameter that if `TRUE` will send a `WM_NOTIFY` message to the parent of the ModernUI_SmartPanel control with a code of `MUISPN_SELCHANGED` and a `NM_MUISMARTPANEL` structure.
 
 *Parameters*: `hModernUI_SmartPanel`, `bNotify`
 
 **MUISmartPanelPrevPanel**
 
-*Description*: Sets the active current panel to the previous panel. If style `MUISPS_SPS_WRAPAROUND` is specified at creation, the panel will move and wrap around from the first panel to the last panel if it is currently at the first panel, instead of doing nothing. If panels are set to slide (animate) with any of the styles `MUISPS_SLIDEPANELS_SLOW`, `MUISPS_SLIDEPANELS_NORMAL`, `MUISPS_SLIDEPANELS` , `MUISPS_SLIDEPANELS_FAST`,`MUISPS_SLIDEPANELS_VFAST` 
-they will slide from right  to left. bNotify is an optional parameter that if `TRUE`  will send a `WM_NOTIFY` message to the parent of the ModernUI_SmartPanel control with a code of `MUISPN_SELCHANGED` and a `NM_MUISMARTPANEL` structure.
+*Description*: Sets the active current panel to the previous panel. If style `MUISPS_SPS_WRAPAROUND` is specified at creation, the panel will move and wrap around from the first panel to the last panel if it is currently at the first panel, instead of doing nothing. If panels are set to slide (animate) with any of the styles `MUISPS_SLIDEPANELS_SLOW`, `MUISPS_SLIDEPANELS_NORMAL`, `MUISPS_SLIDEPANELS` , `MUISPS_SLIDEPANELS_FAST`,`MUISPS_SLIDEPANELS_VFAST` they will slide from right  to left. bNotify is an optional parameter that if `TRUE`  will send a `WM_NOTIFY` message to the parent of the ModernUI_SmartPanel control with a code of `MUISPN_SELCHANGED` and a `NM_MUISMARTPANEL` structure.
 
 *Parameters*: `hModernUI_SmartPanel`, `bNotify`
 

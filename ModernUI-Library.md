@@ -122,20 +122,31 @@
 
 ### ModernUI Macros
 
+<details><sumary markdown="span"><code>MUI_ARGBCOLOR</code></sumary>
 ```
 MUI_ARGBCOLOR MACRO alpha, red, green, blue
     EXITM < alpha SHL 24 OR red SHL 16 OR green SHL 8 OR blue >
 ENDM
-
+```
+</details>
+<details><sumary markdown="span"><code>AlphaRGB</code></sumary>
+```
 AlphaRGB MACRO alpha, red, green, blue
-    EXITM < alpha SHL 24 OR red SHL 16 OR green SHL 8 OR blue >
-ENDM
-
-MUI_RGBCOLOR MACRO red:REQ, green:REQ, blue:REQ
-    EXITM < red or green shl 8 or blue shl 16 >
-ENDM
-
-RGB MACRO red:REQ, green:REQ, blue:REQ
-    EXITM < red or green shl 8 or blue shl 16 >
+​    EXITM < alpha SHL 24 OR red SHL 16 OR green SHL 8 OR blue >
 ENDM
 ```
+</details>
+<details><sumary markdown="span"><code>MUI_RGBCOLOR</code></sumary>
+```
+MUI_RGBCOLOR MACRO red:REQ, green:REQ, blue:REQ
+​    EXITM < red or green shl 8 or blue shl 16 >
+ENDM
+```
+</details>
+<details><sumary markdown="span"><code>RGB</code></sumary>
+```
+RGB MACRO red:REQ, green:REQ, blue:REQ
+​    EXITM < red or green shl 8 or blue shl 16 >
+ENDM
+```
+</details>

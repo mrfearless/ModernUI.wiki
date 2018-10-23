@@ -20,7 +20,7 @@
 
 **MUIButtonGetProperty**
 
-*Description*: Get a ModernUI_Button property from the *internal* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties.
+*Description*: Get a ModernUI_Button property from the *external* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties.
 
 *Parameters*: `hModernUI_Button`, `dwProperty`
 

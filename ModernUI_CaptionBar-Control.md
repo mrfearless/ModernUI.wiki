@@ -2,67 +2,67 @@
 
 **MUICaptionBarRegister**
 
-*Description*: 
+*Description*: Registers the ModernUI_CaptionBar class, which allows the control to be created via dialog resources or via CreateWindowEx and specifying the classname `ModernUI_CaptionBar`. If using the RadASM custom class control instead of a the ModernUI RadASM Design Time Controls specify `ModernUI_CaptionBar` as the classname.
 
 *Parameters*: None
 
 **MUICaptionBarCreate**
 
-*Description*: 
+*Description*: Creates a ModernUI_CaptionBar control. Returns in `eax` the handle of the newly created control or `NULL`.
 
 *Parameters*: `hWndParent`, `lpszCaptionText`, `dwCaptionHeight`, `dwResourceID`, `dwStyle`
 
 **MUICaptionBarSetProperty**
 
-*Description*: 
+*Description*: Set a ModernUI_CaptionBar property with a value, which is stored in the *external* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties.
 
 *Parameters*:` hModernUI_CaptionBar`, `dwProperty`, `dwPropertyValue`
 
 **MUICaptionBarGetProperty**
 
-*Description*: 
+*Description*: Get a ModernUI_CaptionBar property from the *internal* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties.
 
 *Parameters*: `hModernUI_CaptionBar`, `dwProperty`
 
 **MUICaptionBarLoadIcons**
 
-*Description*: 
+*Description*: Load minimize, restore, maximise and/or close icons from resource ids specified.
 
 *Parameters*: `hModernUI_CaptionBar`, `idResMin`, `idResMinAlt`, `idResMax`, `idResMaxAlt`, `idResRes`, `idResResAlt`, `idResClose`, `idResCloseAlt`
 
 **MUICaptionBarLoadIconsDll**
 
-*Description*: 
+*Description*: Load minimize, restore, maximise and/or close icons from resource ids specified and uses hInstance specified so that the resources can be loaded from within a dll
 
 *Parameters*: `hModernUI_CaptionBar`, `hInstance`, `idResMin`, `idResMinAlt`, `idResMax`, `idResMaxAlt`, `idResRes`, `idResResAlt`, `idResClose`, `idResCloseAlt`
 
 **MUICaptionBarLoadBackImage**
 
-*Description*: 
+*Description*: Loads an image for the back of the ModernUI_CaptionBar, typically a logo.
 
 *Parameters*: `hModernUI_CaptionBar`, `dwImageType`, `dwResIDImage`
 
 **MUICaptionBarAddButton**
 
-*Description*: 
+*Description*: Adds a caption bar button to the ModernUI_CaptionBar control. Caption buttons add added to the left of existing minimize, restore, maximize and/or close buttons. Loads the icons for the caption button from resource ids specified.
 
 *Parameters*: `hModernUI_CaptionBar`, `lpszButtonText`, `dwResourceID`, `dwResIDImage`, `dwResIDImageAlt`
 
 **MUICaptionBarAddButtonEx**
 
-*Description*: 
+*Description*: Adds a caption bar button to the ModernUI_CaptionBar control. Caption buttons add added to the left of existing minimize, restore, maximize and/or close buttons. Uses handles specified for already loaded icons for the caption button.
 
 *Parameters*: `hModernUI_CaptionBar`, `lpszButtonText`, `dwResourceID`, `hIcon`, `hIconAlt`
 
 **MUICapButtonSetProperty**
 
-*Description*: 
+*Description*: Sets a property for a caption bar button.
 
 *Parameters*: `hCapButton`, `dwProperty`,` dwPropertyValue`
 
 **MUICapButtonGetProperty**
 
-*Description*: 
+*Description*: Gets a property for a caption bar button.
 
 *Parameters*: `hCapButton`, `dwProperty`
 

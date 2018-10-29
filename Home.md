@@ -19,7 +19,7 @@ Welcome to the ModernUI wiki!
 - ModernUI_NotifyIcon
 - [ModernUI_ProgressBar](ModernUI_ProgressBar-Control)
 - [ModernUI_ProgressDots](ModernUI_ProgressDots-Control)
-- [ModernUI_Region](ModernUI_Region-Control)
+- [ModernUI_RegionButton](ModernUI_RegionButton-Control)
 - ModernUI_ScrollBar
 - [ModernUI_SmartPanel](ModernUI_SmartPanel-Control)
 - [ModernUI_Text](ModernUI_Text-Control)

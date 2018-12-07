@@ -88,7 +88,7 @@
 
 *Description*: Creates a transparent icon with text. Useful for percentages, degrees or other text information.
 
-*Parameters*: `hModernUI_TrayIcon`, `lpszText`, `lpszFont`, `dwTextColorRGB`
+*Parameters*: `hModernUI_TrayMenu`, `lpszText`, `lpszFont`, `dwTextColorRGB`
 
 *Tray Icon Functions (standalone - no menu):*
 
@@ -121,6 +121,12 @@
 *Description*: Notification with a message to show over the standalone tray icon.
 
 *Parameters*: `hModernUI_TrayIcon`, `lpszNotificationMessage`, `lpszNotificationTitle`, `dwTimeout`, `dwStyle`
+
+**MUITrayIconSetTrayIconText**
+
+*Description*: Creates a transparent icon with text. Useful for percentages, degrees or other text information.
+
+*Parameters*: `hModernUI_TrayIcon`, `lpszText`, `lpszFont`, `dwTextColorRGB`
 
 ## TrayMenu Styles
 

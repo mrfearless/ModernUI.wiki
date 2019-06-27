@@ -22,6 +22,7 @@ Welcome to the ModernUI wiki!
 - [ModernUI_RegionButton](ModernUI_RegionButton-Control)
 - ModernUI_ScrollBar
 - [ModernUI_SmartPanel](ModernUI_SmartPanel-Control)
+- [ModernUI_Spinner](ModernUI_Spinner-Control)
 - [ModernUI_Text](ModernUI_Text-Control)
 - [ModernUI_Tooltip](ModernUI_Tooltip-Control)
 - [ModernUI_TrayMenu](ModernUI_TrayMenu-Control)

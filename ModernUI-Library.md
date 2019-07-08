@@ -1,7 +1,6 @@
 ## ModernUI Functions
 
-<details><summary markdown="span">ModernUI Base Functions</summary>
-
+### ModernUI Base Functions
 
 <details><summary markdown="span">MUIGetExtProperty</summary>
 
@@ -27,299 +26,279 @@
 
 *Parameters*: `hControl`, `dwProperty`, `dwPropertyValue`</details>
 
-</details>
 
-<details><summary markdown="span">ModernUI Memory Functions</summary>
+### ModernUI Memory Functions
 
-
-**MUIAllocMemProperties**
+<details><summary markdown="span">MUIAllocMemProperties</summary>
 
 *Description*: Allocates memory for the internal or external properties storage - typically during `WM_CREATE`event and this memory is freed by calla to the `MUIFreeMemProperties` function during `WM_DESTROY` event.
 
-*Parameters*: `hControl`, `cbWndExtraOffset`, `dwSizeToAllocate`
+*Parameters*: `hControl`, `cbWndExtraOffset`, `dwSizeToAllocate`</details>
 
-**MUIFreeMemProperties**
+<details><summary markdown="span">MUIFreeMemProperties</summary>
 
 *Description*: Frees memory allocated via the `MUIAllocMemProperties` function. Used at the `WM_DESTROY` event typically. Make sure any cleanup routines are called before freeing any memory.
 
-*Parameters*: `hControl`, `cbWndExtraOffset`
+*Parameters*: `hControl`, `cbWndExtraOffset`</details>
 
-**MUIAllocStructureMemory**
+<details><summary markdown="span">MUIAllocStructureMemory</summary>
 
 *Description*: Dynamically allocates (or reallocates) memory for a specified array of structures and auto increments the total items in the array, and returns a pointer to the new current item in the array of structures.
 
-*Parameters*: `dwPtrStructMem`, `TotalItems`, `ItemSize`
-
-</details>
-
-<details><summary markdown="span">ModernUI GDI  Functions</summary>
+*Parameters*: `dwPtrStructMem`, `TotalItems`, `ItemSize`</details>
 
 
-**MUIGDIDoubleBufferStart**
+### ModernUI GDI  Functions
+
+<details><summary markdown="span">MUIGDIDoubleBufferStart</summary>
 
 *Description*: 
 
-*Parameters*: `hWin`, `hdcSource`, `lpHDCBuffer`, `lpClientRect`, `lphBufferBitmap`
+*Parameters*: `hWin`, `hdcSource`, `lpHDCBuffer`, `lpClientRect`, `lphBufferBitmap`</details>
 
-**MUIGDIDoubleBufferFinish**
-
-*Description*: 
-
-*Parameters*: `hdcBuffer`, `hBufferBitmap`, `hBitmapUsed`, `hFontUsed`, `hBrushUsed`, `hPenUsed`
-
-**MUIGDIBlend**
+<details><summary markdown="span">MUIGDIDoubleBufferFinish</summary>
 
 *Description*: 
 
-*Parameters*: `hWin`, `hdc`, `dwColor`, `dwBlendLevel`
+*Parameters*: `hdcBuffer`, `hBufferBitmap`, `hBitmapUsed`, `hFontUsed`, `hBrushUsed`, `hPenUsed`</details>
 
-**MUIGDIBlendBitmaps**
-
-*Description*: 
-
-*Parameters*: `hBitmap1`, `hBitmap2`, `dwColorBitmap2`, `dwTransparency`
-
-**MUIGDIStretchBitmap**
+<details><summary markdown="span">MUIGDIBlend</summary>
 
 *Description*: 
 
-*Parameters*:  `hBitmap`, `lpBoundsRect`, `lpdwBitmapWidth`, `lpdwBitmapHeight`, `lpdwX`, `lpdwY`
+*Parameters*: `hWin`, `hdc`, `dwColor`, `dwBlendLevel`</details>
 
-**MUIGDIStretchImage**
-
-*Description*: 
-
-*Parameters*: `hImage`, `dwImageTyp`e, `lpBoundsRect`, `lpdwImageWidth`, `lpdwImageHeight`, `lpdwImageX`, `lpdwImageY`
-
-**MUIGDIRotateCenterBitmap**
+<details><summary markdown="span">MUIGDIBlendBitmaps</summary>
 
 *Description*: 
 
-*Parameters*: `hWin`, `hBitmap`, `dwAngle`, `dwBackColor`
+*Parameters*: `hBitmap1`, `hBitmap2`, `dwColorBitmap2`, `dwTransparency`</details>
 
-**MUIGDIPaintFill**
-
-*Description*: 
-
-*Parameters*: `hdc`, `lpFillRect`, `dwFillColor`
-
-**MUIGDIPaintFrame**
+<details><summary markdown="span">MUIGDIStretchBitmap</summary>
 
 *Description*: 
 
-*Parameters*: `hdc`, `lpFrameRect`, `dwFrameColor`, `dwFrameStyle`
+*Parameters*:  `hBitmap`, `lpBoundsRect`, `lpdwBitmapWidth`, `lpdwBitmapHeight`, `lpdwX`, `lpdwY`</details>
 
-</details>
+<details><summary markdown="span">MUIGDIStretchImage</summary>
 
-<details><summary markdown="span">ModernUI GDIPlus  Functions</summary>
+*Description*: 
+
+*Parameters*: `hImage`, `dwImageTyp`e, `lpBoundsRect`, `lpdwImageWidth`, `lpdwImageHeight`, `lpdwImageX`, `lpdwImageY`</details>
+
+<details><summary markdown="span">MUIGDIRotateCenterBitmap</summary>
+
+*Description*: 
+
+*Parameters*: `hWin`, `hBitmap`, `dwAngle`, `dwBackColor`</details>
+
+<details><summary markdown="span">MUIGDIPaintFill</summary>
+
+*Description*: 
+
+*Parameters*: `hdc`, `lpFillRect`, `dwFillColor`</details>
+
+<details><summary markdown="span">MUIGDIPaintFrame</summary>
+
+*Description*: 
+
+*Parameters*: `hdc`, `lpFrameRect`, `dwFrameColor`, `dwFrameStyle`</details>
 
 
-**MUIGDIPlusStart**
+### ModernUI GDIPlus  Functions
+
+<details><summary markdown="span">MUIGDIPlusStart</summary>
 
 *Description*: Wrapper for GDIPlus startup.
 
-*Parameters*: None
+*Parameters*: None</details>
 
-**MUIGDIPlusFinish**
+<details><summary markdown="span">MUIGDIPlusFinish</summary>
 
 *Description*:  Wrapper for GDIPlus shutdown.
 
-*Parameters*: None
+*Parameters*: None</details>
 
-MUIGDIPlusDoubleBufferStart
-
-*Description*: 
-
-*Parameters*: hWin, pGraphics, lpBitmapHandle, lpGraphicsBuffer
-
-**MUIGDIPlusDoubleBufferFinish**
+<details><summary markdown="span">MUIGDIPlusDoubleBufferStart</summary>
 
 *Description*: 
 
-*Parameters*: hWin, pGraphics, hBitmap, pGraphicsBuffer
+*Parameters*: hWin, pGraphics, lpBitmapHandle, lpGraphicsBuffer</details>
 
-**MUIGDIPlusRotateCenterImage**
-
-*Description*: 
-
-*Parameters*: hImage, fAngle
-
-**MUIGDIPlusPaintFill**
+<details><summary markdown="span">MUIGDIPlusDoubleBufferFinish</summary>
 
 *Description*: 
 
-*Parameters*: pGraphics, lpFillGdipRect, dwFillColor
+*Parameters*: hWin, pGraphics, hBitmap, pGraphicsBuffer</details>
 
-**MUIGDIPlusPaintFillI**
-
-*Description*: 
-
-*Parameters*: pGraphics, lpFillRectI, dwFillColor
-
-**MUIGDIPlusPaintFrame**
+<details><summary markdown="span">MUIGDIPlusRotateCenterImage</summary>
 
 *Description*: 
 
-*Parameters*: pGraphics, lpFrameGdipRect, dwFrameColor, dwFrameStyle
+*Parameters*: hImage, fAngle</details>
 
-**MUIGDIPlusPaintFrameI**
-
-*Description*: 
-
-*Parameters*: pGraphics, lpFrameRectI, dwFrameColor, dwFrameStyle
-
-**MUILoadPngFromResource**
+<details><summary markdown="span">MUIGDIPlusPaintFill</summary>
 
 *Description*: 
 
-*Parameters*: hWin, dwInstanceProperty, dwProperty, idPngRes
+*Parameters*: pGraphics, lpFillGdipRect, dwFillColor</details>
 
-**MUIGDIPlusRectToGdipRect**
+<details><summary markdown="span">MUIGDIPlusPaintFillI</summary>
 
 *Description*: 
 
-*Parameters*: lpRect, lpGdipRect
+*Parameters*: pGraphics, lpFillRectI, dwFillColor</details>
 
-</details>
+<details><summary markdown="span">MUIGDIPlusPaintFrame</summary>
 
-<details><summary markdown="span">ModernUI Painting And Color Functions</summary>
+*Description*: 
+
+*Parameters*: pGraphics, lpFrameGdipRect, dwFrameColor, dwFrameStyle</details>
+
+<details><summary markdown="span">MUIGDIPlusPaintFrameI</summary>
+
+*Description*: 
+
+*Parameters*: pGraphics, lpFrameRectI, dwFrameColor, dwFrameStyle</details>
+
+<details><summary markdown="span">MUILoadPngFromResource</summary>
+
+*Description*: 
+
+*Parameters*: hWin, dwInstanceProperty, dwProperty, idPngRes</details>
+
+<details><summary markdown="span">MUIGDIPlusRectToGdipRect</summary>
+
+*Description*: 
+
+*Parameters*: lpRect, lpGdipRect</details>
 
 
-**MUIPaintBackground**
+### ModernUI Painting And Color Functions
+
+<details><summary markdown="span">MUIPaintBackground</summary>
 
 *Description*: Paints the background color of a dialog or window a specified RGB color and also a border for the window in a specified RGB color. The `MUI_RGBCOLOR` macro is provided for ease of use.
 
-*Parameters*: `hDialogWindow`, `dwBackColor`, `dwBorderColor`
+*Parameters*: `hDialogWindow`, `dwBackColor`, `dwBorderColor`</details>
 
-**MUIPaintBackgroundImage**
+<details><summary markdown="span">MUIPaintBackgroundImage</summary>
 
 *Description*: Similar to `MUIPaintBackground` function, but allows painting of an image as well and specifies the location of the image with the `dwImageLocation` parameter, values can be one of the following: `MUIIL_CENTER`, `MUIIL_BOTTOMLEFT`, `MUIIL_BOTTOMRIGHT`, `MUIIL_TOPLEFT`, `MUIIL_TOPRIGHT`, `MUIIL_TOPCENTER`, or `MUIIL_BOTTOMCENTER`. Image types can be one of the following values: `MUIIT_NONE`, `MUIIT_BMP`,`MUIIT_ICO`, or `MUIIT_PNG`. 
 
-*Parameters*: `hDialogWindow`, `dwBackColor`, `dwBorderColor`, `hImage`, `dwImageType`, `dwImageLocation`
+*Parameters*: `hDialogWindow`, `dwBackColor`, `dwBorderColor`, `hImage`, `dwImageType`, `dwImageLocation`</details>
 
-**MUIGetParentBackgroundColor**
+<details><summary markdown="span">MUIGetParentBackgroundColor</summary>
 
 *Description*: Retrieves the background color of the parent window and returns the value in `eax` as an RGB value. Useful for other controls to default to a particular color based on parents background color.
 
-*Parameters*: `hControl`
+*Parameters*: `hControl`</details>
 
-**MUIGetParentBackgroundBitmap**
+<details><summary markdown="span">MUIGetParentBackgroundBitmap</summary>
 
 *Description*: Attemps to retrieve the background, as a bitmap (returns `hBitmap` in `eax`), of the parent control, relative to the child control. Useful for faking transparency effects in the child control.
 
-*Parameters*: `hControl`
-
-</details>
-
-<details><summary markdown="span">ModernUI Window/Dialog Functions</summary>
+*Parameters*: `hControl`</details>
 
 
-**MUIApplyToDialog**
+### ModernUI Window/Dialog Functions
+
+<details><summary markdown="span">MUIApplyToDialog</summary>
+
 *Description*: Applies the ModernUI style to a dialogbox, which is a borderless window and removes the titlebar, system box, min, max, resore and exit buttons. Setting a modern looking caption and min, max, restore and exit buttons and can be achieved with the `ModernUI_CaptionBar` control. dwDropbShadow and dwClipping are parameters for enabling/disabling drop shadows and/or clipping by passing `TRUE` or `FALSE`.
 
-*Parameters*: `hDialogWindow`, `dwDropShadow`, `dwClipping`
+*Parameters*: `hDialogWindow`, `dwDropShadow`, `dwClipping`</details>
 
-**MUICenterWindow**
+<details><summary markdown="span">MUICenterWindow</summary>
 
 *Description*: Centers a window relative to another window's position.
 
-*Parameters*: `hWndChild`, `hWndParent`
+*Parameters*: `hWndChild`, `hWndParent`</details>
 
-**MUIGetParentRelativeWindowRect**
+<details><summary markdown="span">MUIGetParentRelativeWindowRect</summary>
 
 *Description*: 
 
-*Parameters*: 
-
-</details>
-
-<details><summary markdown="span">ModernUI Region Functions</summary>
+*Parameters*: </details>
 
 
-**MUILoadRegionFromResource**
+### ModernUI Region Functions
+
+<details><summary markdown="span">MUILoadRegionFromResource</summary>
 
 *Description*: Loads a GDI region that is stored as `RC_DATA` in a resource. On return the variables pointed to by the`lpRegion`,  and `lpdwSizeRegion` parameters will contain the pointer to the region and the size of the region. The region can be used to make custom window shapes for controls or dialog windows.
 
-*Parameters*: `hInstance`, `idRgnRes`, `lpRegion`, `lpdwSizeRegion`
+*Parameters*: `hInstance`, `idRgnRes`, `lpRegion`, `lpdwSizeRegion`</details>
 
-**MUISetRegionFromResource**
+<details><summary markdown="span">MUISetRegionFromResource</summary>
 
 *Description*: Loads a region from a resource (similar to the `MUILoadRegionFromResource` function) and sets the region to the window specified by the `hWin` parameter. Additionally creates a copy of the region and returns this to the variable pointed to by the `lpdwCopyRgn` parameter - for use with drawing frame borders for example.
 
-*Parameters*: `hWin`, `idRgnRes`, `lpdwCopyRgn`, `bRedraw`
-
-</details>
-
-<details><summary markdown="span">ModernUI Font Functions</summary>
+*Parameters*: `hWin`, `idRgnRes`, `lpdwCopyRgn`, `bRedraw`</details>
 
 
-**MUIPointSizeToLogicalUnit**
+### ModernUI Font Functions
+
+<details><summary markdown="span">MUIPointSizeToLogicalUnit</summary>
 
 *Description*: Converts point sizes to logical units. Typically used for converting font sizes to logical units.
 
-*Parameters*:; `hControl`, `dwPointSize`
-
-</details>
-
-<details><summary markdown="span">ModernUI Image Functions</summary>
+*Parameters*:; `hControl`, `dwPointSize`</details>
 
 
-**MUIGetImageSize**
+### ModernUI Image Functions
+
+<details><summary markdown="span">MUIGetImageSize</summary>
 
 *Description*: Gets the image size of the specified image, based on the specified type: icon, bitmap or png. Width and Height are returned into the variables pointed to by the `lpdwImageWidth` and `lpdwImageHeight` parameters if successful.
 
-*Parameters*: `hImage`, `dwImageType`, `lpdwImageWidth`, `lpdwImageHeight`
+*Parameters*: `hImage`, `dwImageType`, `lpdwImageWidth`, `lpdwImageHeight`</details>
 
-**MUIGetImageSizeEx**
+<details><summary markdown="span">MUIGetImageSizeEx</summary>
 
 *Description*: 
 
-*Parameters*: 
+*Parameters*: </details>
 
-**MUICreateIconFromMemory**
+<details><summary markdown="span">MUICreateIconFromMemory</summary>
 
 *Description*: Create an icon from data stored in memory. Typically defined in the `.data` section as a variable with a sequence of binary data. Use `bin2dbex` from masm32 package to generate the byte sequence required.
 
-*Parameters*: `pIconData`, `iIcon`
+*Parameters*: `pIconData`, `iIcon`</details>
 
-**MUICreateCursorFromMemory**
+<details><summary markdown="span">MUICreateCursorFromMemory</summary>
+
+*Description*: 
+
+*Parameters*: </details>
+
+<details><summary markdown="span">MUICreateBitmapFromMemory</summary>
+
+*Description*: 
+
+*Parameters*: </details>
+
+<details><summary markdown="span">MUILoadBitmapFromResource</summary>
+
+*Description*: 
+
+*Parameters*: </details>
+
+<details><summary markdown="span">MUILoadIconFromResource</summary>
 
 *Description*: 
 
 *Parameters*: 
 
-**MUICreateBitmapFromMemory**
+<details><summary markdown="span">MUILoadImageFromResource</summary>
 
 *Description*: 
 
-*Parameters*: 
-
-**MUILoadBitmapFromResource**
-
-*Description*: 
-
-*Parameters*: 
-
-**MUILoadIconFromResource**
-
-*Description*: 
-
-*Parameters*: 
-
-**MUILoadImageFromResource**
-
-*Description*: 
-
-*Parameters*: 
-
-</details>
-
-<details><summary markdown="span">ModernUI DPI Functions</summary>
-
-</details>
+*Parameters*: </details>
 
 
-<details><summary markdown="span">ModernUI Macros</summary>
+### ModernUI DPI Functions
+
 
 ### ModernUI Macros
 
@@ -360,7 +339,5 @@ RGB MACRO red:REQ, green:REQ, blue:REQ
    EXITM < red or green shl 8 or blue shl 16 >
 ENDM
 ```
-
-</details>
 
 </details>

@@ -52,13 +52,13 @@
 
 <details><summary markdown="span">MUIGDIDoubleBufferStart</summary>
 
-*Description*: 
+*Description*: Starts double buffering. Used in a `WM_PAINT` event. Place after `BeginPaint` call. `lpHDCBuffer` points to a variable used to store the dc of the double buffer (eg. hdcMem). `lpClientRect` points to a `RECT` structure used to store the client rectangle. `lphBufferBitmap` points to a variable used to store the double buffer bitmap.
 
 *Parameters*: `hWin`, `hdcSource`, `lpHDCBuffer`, `lpClientRect`, `lphBufferBitmap`</details>
 
 <details><summary markdown="span">MUIGDIDoubleBufferFinish</summary>
 
-*Description*: 
+*Description*: Finishes double buffering and cleans up afterwards. Used in a `WM_PAINT` event. Place before `EndPaint` call and after all Blt calls. `hdcBuffer` is the dc of the double buffer (eg. hdcMem). `hBufferBitmap` is the handle to the double buffer bitmap. `hBitmapUsed`, `hFontUsed`, `hBrushUsed`, and `hPenUsed` are optional parameters. If you have used a bitmap image (not the double buffer bitmap which is hBufferBitmap) or a font, brush or pen in your code in the hdcBuffer you can pass the handles here for cleaning up, otherwise pass 0 for the parameters that you havent used.
 
 *Parameters*: `hdcBuffer`, `hBufferBitmap`, `hBitmapUsed`, `hFontUsed`, `hBrushUsed`, `hPenUsed`</details>
 
@@ -94,13 +94,13 @@
 
 <details><summary markdown="span">MUIGDIPaintFill</summary>
 
-*Description*: 
+*Description*: Fills a rectangle with a specific color. `lpFillRect` is a pointer to a `RECT` containing the bounding box to fill. `dwFillColor` is an `RGBCOLOR` to paint fill the rectangle with.
 
 *Parameters*: `hdc`, `lpFillRect`, `dwFillColor`</details>
 
 <details><summary markdown="span">MUIGDIPaintFrame</summary>
 
-*Description*: 
+*Description*: Draws a border (or parts of) around a rectangle with a specific color. `lpFrameRect` is a pointer to a `RECT` containing the bounding box of the frame. `dwFrameColor` is an `RGBCOLOR` to paint the frame edges. If `dwFrameColor` is -1 then no painting occurs. `dwFrameStyle` indicates what parts of the frame are painted. `dwFrameStyle` can be a combination of the following flags: `MUIPFS_NONE`, `MUIPFS_LEFT`, `MUIPFS_TOP`, `MUIPFS_BOTTOM`, `MUIPFS_RIGHT`, `MUIPFS_ALL`
 
 *Parameters*: `hdc`, `lpFrameRect`, `dwFrameColor`, `dwFrameStyle`</details>
 
@@ -123,55 +123,55 @@
 
 *Description*: 
 
-*Parameters*: hWin, pGraphics, lpBitmapHandle, lpGraphicsBuffer</details>
+*Parameters*: `hWin`, `pGraphics`, `lpBitmapHandle`, `lpGraphicsBuffer`</details>
 
 <details><summary markdown="span">MUIGDIPlusDoubleBufferFinish</summary>
 
 *Description*: 
 
-*Parameters*: hWin, pGraphics, hBitmap, pGraphicsBuffer</details>
+*Parameters*: `hWin`, `pGraphics`, `hBitmap`, `pGraphicsBuffer`</details>
 
 <details><summary markdown="span">MUIGDIPlusRotateCenterImage</summary>
 
-*Description*: 
+*Description*: Rotates an Image around its center. `fAngle` is a `REAL4` value indicating the angle in degrees to rotate the original `hImage` by. Returns a new image handle of the rotated image.
 
-*Parameters*: hImage, fAngle</details>
+*Parameters*: `hImage`, `fAngle`</details>
 
 <details><summary markdown="span">MUIGDIPlusPaintFill</summary>
 
-*Description*: 
+*Description*: Fills a rectangle with a specific color. `lpFillRect` is a pointer to a `GDIRECT` containing the bounding box to fill. `dwFillColor` is an `ARGB` color to paint fill the rectangle with (use `MUI_ARGBCOLOR` macro for ease of use in specifying `ARGB` color).
 
-*Parameters*: pGraphics, lpFillGdipRect, dwFillColor</details>
+*Parameters*: `pGraphics`, `lpFillGdipRect`, `dwFillColor`</details>
 
 <details><summary markdown="span">MUIGDIPlusPaintFillI</summary>
 
-*Description*: 
+*Description*: Fills a rectangle with a specific color. `lpFillRectI` is a pointer to a `RECT` containing the bounding box to fill. `dwFillColor` is an `ARGB` color to paint fill the rectangle with.
 
-*Parameters*: pGraphics, lpFillRectI, dwFillColor</details>
+*Parameters*: `pGraphics`, `lpFillRectI`, `dwFillColor`</details>
 
 <details><summary markdown="span">MUIGDIPlusPaintFrame</summary>
 
-*Description*: 
+*Description*: Draws a border (or parts of) around a rectangle with a specific color. `lpFrameRect` is a pointer to a `GDIRECT` containing the bounding box of the frame. `dwFrameColor` is an `ARGB` color to paint the frame edges (use `MUI_ARGBCOLOR` macro for ease of use in specifying `ARGB` color). If `dwFrameColor` is -1 then no painting occurs. `dwFrameStyle` indicates what parts of the frame are painted. `dwFrameStyle` can be a combination of the following flags: `MUIPFS_NONE`, `MUIPFS_LEFT`, `MUIPFS_TOP`, `MUIPFS_BOTTOM`, `MUIPFS_RIGHT`, `MUIPFS_ALL`
 
-*Parameters*: pGraphics, lpFrameGdipRect, dwFrameColor, dwFrameStyle</details>
+*Parameters*: `pGraphics`, `lpFrameGdipRect`, `dwFrameColor`, `dwFrameStyle`</details>
 
 <details><summary markdown="span">MUIGDIPlusPaintFrameI</summary>
 
-*Description*: 
+*Description*: Draws a border (or parts of) around a rectangle with a specific color. `lpFrameRectI` is a pointer to a `RECT` containing the bounding box of the frame. `dwFrameColor` is an `ARGB` color to paint the frame edges. If `dwFrameColor` is -1 then no painting occurs. `dwFrameStyle` indicates what parts of the frame are painted. `dwFrameStyle` can be a combination of the following flags: `MUIPFS_NONE`, `MUIPFS_LEFT`, `MUIPFS_TOP`, `MUIPFS_BOTTOM`, `MUIPFS_RIGHT`, `MUIPFS_ALL`
 
-*Parameters*: pGraphics, lpFrameRectI, dwFrameColor, dwFrameStyle</details>
+*Parameters*: `pGraphics`, `lpFrameRectI`, `dwFrameColor`, `dwFrameStyle`</details>
 
 <details><summary markdown="span">MUILoadPngFromResource</summary>
 
 *Description*: 
 
-*Parameters*: hWin, dwInstanceProperty, dwProperty, idPngRes</details>
+*Parameters*: `hWin`, `dwInstanceProperty`, `dwProperty`, `idPngRes`</details>
 
 <details><summary markdown="span">MUIGDIPlusRectToGdipRect</summary>
 
-*Description*: 
+*Description*: Convert a normal `RECT` structure to a `GDIPRECT` structure.
 
-*Parameters*: lpRect, lpGdipRect</details>
+*Parameters*: `lpRect`, `lpGdipRect`</details>
 
 
 ### ModernUI Painting And Color Functions
@@ -217,9 +217,9 @@
 
 <details><summary markdown="span">MUIGetParentRelativeWindowRect</summary>
 
-*Description*: 
+*Description*: Get rectangle of a window/control relative to it's parent. `hControl` is the handle to the control to get the relative rectangle for. `lpRectControl` points to a `RECT` structure that will store the result..
 
-*Parameters*: </details>
+*Parameters*: `hControl`, `lpRectControl`</details>
 
 
 ### ModernUI Region Functions
@@ -256,27 +256,27 @@
 
 <details><summary markdown="span">MUIGetImageSizeEx</summary>
 
-*Description*: 
+*Description*: Similar to `MUIGetImageSize`, but also returns centering x and y co-ord information based on rectangle of `hWin`
 
-*Parameters*: </details>
+*Parameters*: `hWin`, `hImage`, `dwImageType`, `lpdwImageWidth`, `lpdwImageHeight`, `lpdwImageXPos`, `lpdwImageYPos`</details>
 
 <details><summary markdown="span">MUICreateIconFromMemory</summary>
 
-*Description*: Create an icon from data stored in memory. Typically defined in the `.data` section as a variable with a sequence of binary data. Use `bin2dbex` from masm32 package to generate the byte sequence required.
+*Description*: Create an icon from data stored in memory. Typically defined in the `.data` section as a variable with a sequence of binary data. Use `bin2dbex` from masm32 package to generate the byte sequence required. `pIconData` is a pointer to the icon file data.
 
 *Parameters*: `pIconData`, `iIcon`</details>
 
 <details><summary markdown="span">MUICreateCursorFromMemory</summary>
 
-*Description*: 
+*Description*: Creates a cursor from icon/cursor data stored in memory. Typically defined in the `.data` section as a variable with a sequence of binary data. Use `bin2dbex` from masm32 package to generate the byte sequence required.`pCursorData` is a pointer to the cursor file data.
 
-*Parameters*: </details>
+*Parameters*: `pCursorData`</details>
 
 <details><summary markdown="span">MUICreateBitmapFromMemory</summary>
 
-*Description*: 
+*Description*: Create an bitmap from data stored in memory. Typically defined in the `.data` section as a variable with a sequence of binary data. Use `bin2dbex` from masm32 package to generate the byte sequence required. `pBitmapData` is a pointer to the bitmap file data.
 
-*Parameters*: </details>
+*Parameters*: `pBitmapData`</details>
 
 <details><summary markdown="span">MUILoadBitmapFromResource</summary>
 

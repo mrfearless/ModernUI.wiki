@@ -3,29 +3,29 @@
 <details><summary markdown="span">ModernUI Base Functions</summary>
 
 
-**MUIGetExtProperty**
+<details><summary markdown="span">MUIGetExtProperty</summary>
 
 *Description*: Get a specified property from the *external* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties. 
 
-*Parameters*: `hControl`, `dwProperty`
+*Parameters*: `hControl`, `dwProperty`</details>
 
-**MUISetExtProperty**
+<details><summary markdown="span">MUISetExtProperty</summary>
 
 *Description*: Set a specified property with a value, which is stored in the *external* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties.
 
-*Parameters*: `hControl`, `dwProperty`, `dwPropertyValue`
+*Parameters*: `hControl`, `dwProperty`, `dwPropertyValue`</details>
 
-**MUIGetIntProperty**
+<details><summary markdown="span">MUIGetIntProperty</summary>
 
 *Description*: Get a specified property from the *internal* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties. 
 
-*Parameters*: `hControl`, `dwProperty`
+*Parameters*: `hControl`, `dwProperty`</details>
 
-**MUISetIntProperty**
+<details><summary markdown="span">MUISetIntProperty</summary>
 
 *Description*: Set a specified property with a value, which is stored in the *internal* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties.
 
-*Parameters*: `hControl`, `dwProperty`, `dwPropertyValue`
+*Parameters*: `hControl`, `dwProperty`, `dwPropertyValue`</details>
 
 </details>
 

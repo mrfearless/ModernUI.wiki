@@ -1,5 +1,7 @@
 ## ModernUI Functions
 
+<details><summary markdown="span">Base Functions</summary>
+
 **MUIGetExtProperty**
 
 *Description*: Get a specified property from the *external* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties. 
@@ -23,6 +25,8 @@
 *Description*: Set a specified property with a value, which is stored in the *internal* properties structure. Properties are defined as equates and are actually offsets into the memory location used to store the properties.
 
 *Parameters*: `hControl`, `dwProperty`, `dwPropertyValue`
+
+</details>
 
 **MUIPointSizeToLogicalUnit**
 

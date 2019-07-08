@@ -288,7 +288,7 @@
 
 *Description*: 
 
-*Parameters*: 
+*Parameters*: </details>
 
 <details><summary markdown="span">MUILoadImageFromResource</summary>
 

@@ -8,7 +8,7 @@ The ModernUI Library consists of two files:
 
 Building with Microsoft MASM (`ML.EXE`):
 ```
-ML.EXE /c /coff /Cp /nologo /I"X:\MASM32\Include" ModernUI.asm
+ML.EXE /c /coff /Cp /nologo /I"X:\MASM32\Include" *.asm
 ```
 *X: is the drive letter where your MASM32 SDK includes files are located, replace with the appropriate drive letter for your installation, or modify the path for your installed location.*
 
